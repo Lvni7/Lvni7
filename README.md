@@ -27,6 +27,14 @@ I also build open-source tools that make AI coding agents more useful: skills th
 <p><a href="https://github.com/Lvni7/gpt-second-opinion"><b>gpt-second-opinion</b></a><br>GPT reviews your coding agent's plans and code, then the two models debate. Every finding is checked and written down.</p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Lvni7/whatsapp-reader"><img src="https://raw.githubusercontent.com/Lvni7/whatsapp-reader/main/assets/overview.png" alt="A client's WhatsApp voice notes and screenshots turned into one file for an AI agent"></a>
+<p><a href="https://github.com/Lvni7/whatsapp-reader"><b>whatsapp-reader</b></a><br>Your AI agent reads a WhatsApp conversation: voice notes transcribed on your Mac, screenshots in place, in order.</p>
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
 </table>
 
 #### Contact
